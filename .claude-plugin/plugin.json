@@ -1,0 +1,1 @@
+{ "name": "prompt-master", "version": "0.2.0", "description": "Rewrites your rough prompt into a better one and holds it for your review before it is sent", "types": "./types/index.d.ts", "license": "MIT" }
